@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ffffff" />
+  <title>The Core Conduit | Tech and growth partner for small businesses</title>
+  <meta name="description" content="The Core Conduit is the tech and growth partner for small businesses and founders: everyday problem-solving, websites and online stores, AI and automation, brand strategy and marketing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=32" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href="https://thecoreconduit.vercel.app/" />
+  <!-- Link previews on WhatsApp, LinkedIn, X etc. Replace the domain if you use a custom one. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="The Core Conduit" />
+  <meta property="og:title" content="The Core Conduit | From daily fixes to full growth" />
+  <meta property="og:description" content="The tech and growth partner for small businesses and founders." />
+  <meta property="og:url" content="https://thecoreconduit.vercel.app/" />
+  <meta property="og:image" content="https://thecoreconduit.vercel.app/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+</head>
+<body>
+
+  <!-- shared icons -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-ai" viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></symbol>
+    <symbol id="i-web" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8M12 18v3"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 20h18M6 16v-4M11 16V8M16 16v-6M21 16V5"/></symbol>
+    <symbol id="i-tool" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 15h2M12 15h2M8 18h8"/></symbol>
+    <symbol id="i-brand" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18M3 12h18"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></symbol>
+    <symbol id="i-flow" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M10 6.5h4a3 3 0 0 1 3 3V14"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/></symbol>
+    <symbol id="i-call" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-design" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 9v12"/></symbol>
+    <symbol id="i-audit" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M8 10.5l2 2 3.5-3.5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></symbol>
+  </svg>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#top" class="logo" aria-label="The Core Conduit home">
+        <span class="logo__mark" aria-hidden="true"></span>
+        <span>the core conduit</span>
+      </a>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="nav__links" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#ai">AI agents</a>
+        <a href="#how">How we work</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="btn btn--small">Book a free call</a>
+        <div class="nav__contact">
+          <a href="https://wa.me/919845627052" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="tel:+919845627052">+91 98456 27052</a>
+          <a href="mailto:thecoreconduitofficial@gmail.com">thecoreconduitofficial@gmail.com</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container">
+        <h1 class="hero__title reveal">
+          <span class="line">From daily fixes</span>
+          <span class="line">to <span class="hero__accent">full growth.</span></span>
+        </h1>
+        <div class="hero__bottom">
+          <p class="hero__lead reveal">The tech and growth partner for small businesses and founders. Whether it's a problem you deal with every day, setting up your store and website, or growing with brand strategy and marketing, we build the solution that helps your business run smoother, save time and money, and grow.</p>
+          <div class="hero__cta reveal">
+            <a href="#contact" class="btn btn--blue">Book a free call <span aria-hidden="true">→</span></a>
+            <a href="https://wa.me/919845627052" target="_blank" rel="noopener" class="btn btn--ghost"><svg class="ico"><use href="#i-wa"/></svg>WhatsApp us</a>
+          </div>
+        </div>
+
+        <div class="pains reveal">
+          <div class="pains__head">
+            <p class="pains__label">Sound familiar?</p>
+            <a href="#contact" class="link pains__link">We can fix these <svg class="ico ico--sm"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="pains__viewport">
+            <ul class="pains__track">
+              <li>&ldquo;I answer the same customer questions on WhatsApp all day.&rdquo;</li>
+              <li>&ldquo;Leads come in, but nobody follows up in time.&rdquo;</li>
+              <li>&ldquo;I copy addresses by hand to print shipping labels.&rdquo;</li>
+              <li>&ldquo;I only find out something is out of stock after it runs out.&rdquo;</li>
+              <li>&ldquo;Returns and refunds are tracked in a notebook.&rdquo;</li>
+              <li>&ldquo;Orders, payments and invoices are all in different places.&rdquo;</li>
+              <li>&ldquo;I don't know which posts or ads actually bring sales.&rdquo;</li>
+              <li>&ldquo;I want reviews but never get around to asking.&rdquo;</li>
+              <li>&ldquo;Ads feel too expensive to even try.&rdquo;</li>
+              <li>&ldquo;My website looks outdated and brings no enquiries.&rdquo;</li>
+              <li aria-hidden="true">&ldquo;I answer the same customer questions on WhatsApp all day.&rdquo;</li>
+              <li aria-hidden="true">&ldquo;Leads come in, but nobody follows up in time.&rdquo;</li>
+              <li aria-hidden="true">&ldquo;I copy addresses by hand to print shipping labels.&rdquo;</li>
+              <li aria-hidden="true">&ldquo;I only find out something is out of stock after it runs out.&rdquo;</li>
+              <li aria-hidden="true">&ldquo;Returns and refunds are tracked in a notebook.&rdquo;</li>
+              <li aria-hidden="true">&ldquo;Orders, payments and invoices are all in different places.&rdquo;</li>
+              <li aria-hidden="true">&ldquo;I don't know which posts or ads actually bring sales.&rdquo;</li>
+              <li aria-hidden="true">&ldquo;I want reviews but never get around to asking.&rdquo;</li>
+              <li aria-hidden="true">&ldquo;Ads feel too expensive to even try.&rdquo;</li>
+              <li aria-hidden="true">&ldquo;My website looks outdated and brings no enquiries.&rdquo;</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- moving strip of real project screenshots -->
+      <div class="showcase" aria-label="Project screenshots">
+        <div class="showcase__track">
+          <a href="#p-zeroclue" class="shot"><img src="images/zeroclue.jpg" alt="ZeroClue" /></a>
+          <a href="#p-lifegrids" class="shot"><img src="images/lifegrids.jpg" alt="The Life Grids" /></a>
+          <a href="#p-kalya" class="shot"><img src="images/kalyashastra.jpg" alt="Kalyashastra" /></a>
+          <a href="#p-poorna" class="shot"><img src="images/poorna.jpg" alt="Poorna Impex" /></a>
+          <a href="#p-zeroclue" class="shot" aria-hidden="true" tabindex="-1"><img src="images/zeroclue.jpg" alt="" /></a>
+          <a href="#p-lifegrids" class="shot" aria-hidden="true" tabindex="-1"><img src="images/lifegrids.jpg" alt="" /></a>
+          <a href="#p-kalya" class="shot" aria-hidden="true" tabindex="-1"><img src="images/kalyashastra.jpg" alt="" /></a>
+          <a href="#p-poorna" class="shot" aria-hidden="true" tabindex="-1"><img src="images/poorna.jpg" alt="" /></a>
+          <a href="#p-zeroclue" class="shot" aria-hidden="true" tabindex="-1"><img src="images/zeroclue.jpg" alt="" /></a>
+          <a href="#p-lifegrids" class="shot" aria-hidden="true" tabindex="-1"><img src="images/lifegrids.jpg" alt="" /></a>
+          <a href="#p-kalya" class="shot" aria-hidden="true" tabindex="-1"><img src="images/kalyashastra.jpg" alt="" /></a>
+          <a href="#p-poorna" class="shot" aria-hidden="true" tabindex="-1"><img src="images/poorna.jpg" alt="" /></a>
+          <a href="#p-zeroclue" class="shot" aria-hidden="true" tabindex="-1"><img src="images/zeroclue.jpg" alt="" /></a>
+          <a href="#p-lifegrids" class="shot" aria-hidden="true" tabindex="-1"><img src="images/lifegrids.jpg" alt="" /></a>
+          <a href="#p-kalya" class="shot" aria-hidden="true" tabindex="-1"><img src="images/kalyashastra.jpg" alt="" /></a>
+          <a href="#p-poorna" class="shot" aria-hidden="true" tabindex="-1"><img src="images/poorna.jpg" alt="" /></a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section section--tint" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="label">Services</p>
+          <h2>What we do.</h2>
+          <p>Work with us on a single service or across an entire project.</p>
+        </div>
+        <p class="swipe-hint" aria-hidden="true">Swipe to see more →</p>
+        <div class="pillars swipe">
+          <article class="pillar reveal">
+            <span class="service__icon"><svg><use href="#i-web"/></svg></span>
+            <h3>Build</h3>
+            <p>New websites, apps and tools, made for how your business works.</p>
+            <ul><li>Websites</li><li>Mobile apps</li><li>Shopify stores</li><li>AI agents &amp; automation</li><li>Tools &amp; microsites</li></ul>
+          </article>
+          <article class="pillar reveal">
+            <span class="service__icon"><svg><use href="#i-audit"/></svg></span>
+            <h3>Improve</h3>
+            <p>Fix what slows you down and turn more visitors into customers.</p>
+            <ul><li>UI/UX design</li><li>Website audits</li><li>Shopify fixes &amp; speed</li><li>Ongoing tech support</li></ul>
+          </article>
+          <article class="pillar reveal">
+            <span class="service__icon"><svg><use href="#i-chart"/></svg></span>
+            <h3>Grow</h3>
+            <p>Reach more of the right people and know what is working.</p>
+            <ul><li>Brand &amp; strategy</li><li>Meta &amp; Google Ads</li><li>YouTube growth</li><li>Analytics &amp; tracking</li></ul>
+          </article>
+        </div>
+        <div class="audit-strip reveal">
+          <div>
+            <h3>Not sure why your website isn't converting?</h3>
+            <p>Our website audit shows where visitors drop off, why, and what to fix first.</p>
+          </div>
+          <a href="#contact" class="btn btn--blue" data-service="Audit">Request an audit <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="label">Selected work</p>
+          <h2>Recent projects.</h2>
+          <p>Products we've built and businesses we continue to support.</p>
+        </div>
+
+        <article class="case case--big reveal" id="p-zeroclue">
+          <a href="https://zeroclue.in" target="_blank" rel="noopener" class="case__shot"><img src="images/zeroclue.jpg" alt="ZeroClue app landing page" loading="lazy" /></a>
+          <div class="case__body">
+            <div class="tags"><span>Mobile app</span><span>AI features</span><span>Android · iOS soon</span></div>
+            <h3>ZeroClue</h3>
+            <p class="case__line">A travel app that turns saved reels into real trips.</p>
+            <p>Built end to end by us: product design, app, backend and website. Share a reel, a Maps list or an AI chat, and ZeroClue finds every place in it, pins them on a map and helps your group plan and replan the trip with AI. Live on the Play Store, App Store coming soon.</p>
+            <a href="https://zeroclue.in" target="_blank" rel="noopener" class="link">Visit zeroclue.in <svg class="ico ico--sm"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <p class="swipe-hint" aria-hidden="true">Swipe to see more →</p>
+        <div class="cases swipe">
+          <article class="case reveal" id="p-youtube">
+            <div class="case__shot case__shot--stats">
+              <div class="yt">
+                <span class="yt__badge">YouTube · 18 months</span>
+                <div class="yt__row"><strong>56K</strong><small>subscribers</small></div>
+                <div class="yt__row"><strong>3.6M</strong><small>views</small></div>
+              </div>
+            </div>
+            <div class="case__body">
+              <div class="tags"><span>YouTube growth</span><span>Google Ads</span></div>
+              <h3>The Life Grids on YouTube</h3>
+              <p>Marketing and Google Ads for a wellness podcast, growing the channel to 56K subscribers and 3.6M views in 18 months.</p>
+            </div>
+          </article>
+
+          <article class="case reveal" id="p-lifegrids">
+            <a href="https://www.thelifegrids.com/" target="_blank" rel="noopener" class="case__shot"><img src="images/lifegrids.jpg" alt="The Life Grids website" loading="lazy" /></a>
+            <div class="case__body">
+              <div class="tags"><span>Website</span></div>
+              <h3>The Life Grids website</h3>
+              <p>The podcast's home online: episodes, a blog and a form for nominating future guests.</p>
+              <a href="https://www.thelifegrids.com/" target="_blank" rel="noopener" class="link">Visit site <svg class="ico ico--sm"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="case reveal" id="p-kalya">
+            <a href="https://kalyashastra.com" target="_blank" rel="noopener" class="case__shot"><img src="images/kalyashastra.jpg" alt="Kalyashastra Shopify store" loading="lazy" /></a>
+            <div class="case__body">
+              <div class="tags"><span>Shopify</span><span>Tech partner</span></div>
+              <h3>Kalyashastra</h3>
+              <p>Ongoing Shopify partner for a natural personal-care brand: store fixes, speed, checkout and custom apps.</p>
+              <a href="https://kalyashastra.com" target="_blank" rel="noopener" class="link">Visit store <svg class="ico ico--sm"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="case reveal" id="p-ritu">
+            <div class="case__shot case__shot--ritu">
+              <div class="phone" aria-hidden="true">
+                <div class="phone__top">Ritu</div>
+                <div class="phone__ring"><span>Day 12</span><small>of your cycle</small></div>
+                <div class="phone__days"><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+              </div>
+            </div>
+            <div class="case__body">
+              <div class="tags"><span>Mobile app</span><span>iOS beta</span></div>
+              <h3>Ritu</h3>
+              <p>A simple, private period tracker, designed and built by us. Now in beta on Apple TestFlight.</p>
+              <a href="https://testflight.apple.com/join/kz4J5gg1" target="_blank" rel="noopener" class="link">Join the beta <svg class="ico ico--sm"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="case reveal" id="p-poorna">
+            <div class="case__shot"><img src="images/poorna.jpg" alt="Spools of blue thread" loading="lazy" /></div>
+            <div class="case__body">
+              <div class="tags"><span>Website</span><span>Brand</span></div>
+              <h3>Poorna Impex</h3>
+              <p>Website and brand direction for an apparel business, built to earn the trust of international buyers.</p>
+            </div>
+          </article>
+
+          <article class="case reveal" id="p-tools">
+            <a href="https://jw-jiva-channel-opportunity-simulat.vercel.app/" target="_blank" rel="noopener" class="case__shot"><img src="images/jiva-simulator.jpg" alt="Jiva channel opportunity simulator" loading="lazy" /></a>
+            <div class="case__body">
+              <div class="tags"><span>Tools</span><span>Microsites</span></div>
+              <h3>Tools &amp; microsites</h3>
+              <p>Focused web tools delivered in days, like a revenue simulator for distributors and a site for exploring teachings.</p>
+              <div class="case__links">
+                <a href="https://jw-jiva-channel-opportunity-simulat.vercel.app/" target="_blank" rel="noopener" class="link">Jiva simulator <svg class="ico ico--sm"><use href="#i-arrow"/></svg></a>
+                <a href="https://parivartana-sutras.vercel.app/" target="_blank" rel="noopener" class="link">Parivartana Sutras <svg class="ico ico--sm"><use href="#i-arrow"/></svg></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AI AGENTS ============ -->
+    <section class="section section--dark" id="ai">
+      <div class="container">
+        <div class="ai__head">
+          <div class="section__head reveal">
+            <p class="label label--light">AI agents &amp; automation</p>
+            <h2>AI agents and automation.</h2>
+            <p>Custom AI agents that handle customer queries, lead follow-up and routine operations, trained on your business and connected to the tools you already use.</p>
+          </div>
+          <a href="#contact" class="btn btn--blue reveal">Talk to us about AI <span aria-hidden="true">→</span></a>
+        </div>
+
+        <p class="swipe-hint" aria-hidden="true">Swipe to see more →</p>
+        <div class="agents swipe">
+          <article class="agent reveal">
+            <svg class="agent__icon"><use href="#i-chat"/></svg>
+            <h3>Customer support agent</h3>
+            <p>Answers questions on your website and WhatsApp around the clock, and hands over to a human when it should.</p>
+          </article>
+          <article class="agent reveal">
+            <svg class="agent__icon"><use href="#i-target"/></svg>
+            <h3>Sales &amp; lead agent</h3>
+            <p>Replies to new enquiries instantly, asks the right questions and books qualified leads into your calendar.</p>
+          </article>
+          <article class="agent reveal">
+            <svg class="agent__icon"><use href="#i-flow"/></svg>
+            <h3>Workflow automation</h3>
+            <p>Connects your forms, sheets, CRM and email so data moves on its own and nobody copies and pastes again.</p>
+          </article>
+          <article class="agent reveal">
+            <svg class="agent__icon"><use href="#i-doc"/></svg>
+            <h3>Knowledge assistant</h3>
+            <p>A private assistant that knows your documents, products and policies, so your team gets answers in seconds.</p>
+          </article>
+          <article class="agent reveal">
+            <svg class="agent__icon"><use href="#i-ai"/></svg>
+            <h3>AI inside your product</h3>
+            <p>Smart features built into your app or website, like the AI trip planning and place detection in ZeroClue.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW WE WORK ============ -->
+    <section class="section section--tint" id="how">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="label">How we work</p>
+          <h2>A straightforward process.</h2>
+        </div>
+        <p class="swipe-hint" aria-hidden="true">Swipe to see more →</p>
+        <ol class="how swipe">
+          <li class="reveal"><span class="how__num">01</span><h3>Discovery call</h3><p>A free 30-minute chat about your idea, goals and budget. You leave with clear next steps either way.</p></li>
+          <li class="reveal"><span class="how__num">02</span><h3>Plan &amp; design</h3><p>A fixed quote, timeline and designs you approve before any code is written.</p></li>
+          <li class="reveal"><span class="how__num">03</span><h3>Build &amp; launch</h3><p>Weekly updates and demos while we build, then a smooth launch on web, Play Store or App Store.</p></li>
+          <li class="reveal"><span class="how__num">04</span><h3>Grow &amp; support</h3><p>Fixes, updates and growth work after launch, for as long as you need us.</p></li>
+        </ol>
+
+        <p class="swipe-hint" aria-hidden="true">Swipe to see more →</p>
+        <div class="models swipe">
+          <article class="model reveal">
+            <p class="model__name">Project</p>
+            <h3>Fixed scope, fixed price</h3>
+            <p>Best for a new app, website or AI agent with a clear goal.</p>
+          </article>
+          <article class="model model--featured reveal">
+            <p class="model__name">Tech partner</p>
+            <h3>Your on-call tech team</h3>
+            <p>A monthly plan for ongoing fixes, updates and growth, like we do for Kalyashastra.</p>
+          </article>
+          <article class="model reveal">
+            <p class="model__name">Quick build</p>
+            <h3>Live in days</h3>
+            <p>Small tools, landing pages and microsites when speed matters most.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="section__head reveal">
+          <p class="label">About us</p>
+          <h2>A Bangalore team that loves solving business problems.</h2>
+        </div>
+        <div class="about__body reveal">
+          <p>The Core Conduit is a team from Bangalore who are good at tech and enjoy nothing more than turning a messy business problem into a simple, working solution.</p>
+          <p>We started the company to give small businesses and founders the kind of technology and growth support that is usually only available to large companies: practical solutions, built properly, at a fair price.</p>
+          <ul class="about__facts">
+            <li><strong>Bangalore</strong><span>Based in India's tech capital, working with clients across India and abroad</span></li>
+            <li><strong>One team</strong><span>Tech, design, AI and marketing under one roof</span></li>
+            <li><strong>Hands-on</strong><span>You work directly with the people building your solution</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container">
+        <div class="strips reveal">
+          <div class="strip">
+            <p class="label">Industries</p>
+            <ul><li>Wellness &amp; media</li><li>D2C &amp; e-commerce</li><li>Travel</li><li>Apparel &amp; export</li><li>Health apps</li><li>Distribution &amp; sales</li></ul>
+          </div>
+          <div class="strip">
+            <p class="label">Tools we use</p>
+            <ul><li>React</li><li>Next.js</li><li>Flutter</li><li>Node.js</li><li>Python</li><li>Firebase</li><li>Shopify</li><li>OpenAI</li><li>Claude</li><li>Google Ads</li><li>Vercel</li><li>Figma</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="container faq-grid">
+        <div class="section__head reveal">
+          <p class="label">FAQ</p>
+          <h2>Frequently asked questions.</h2>
+          <p>Have another question? <a href="#contact" class="link">Get in touch.</a></p>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>How much does a project cost?</summary>
+            <p>It depends on what you're building. After a free call, we send a clear fixed quote, so there are no surprises later.</p>
+          </details>
+          <details>
+            <summary>How long does it take?</summary>
+            <p>Small tools can go live within days. Websites usually take a few weeks, and apps or AI agents a few months. You get a timeline with milestones up front.</p>
+          </details>
+          <details>
+            <summary>What can an AI agent actually do for my business?</summary>
+            <p>Answer customer questions, qualify leads, book appointments, summarise documents, update your sheets and CRM, and more. On the call we'll find the tasks where an agent saves you the most time.</p>
+          </details>
+          <details>
+            <summary>What do I get from a site audit?</summary>
+            <p>A clear report on why visitors aren't turning into customers, covering speed, UX, mobile, checkout, SEO and tracking, with a prioritised list of fixes. We can make the fixes for you too.</p>
+          </details>
+          <details>
+            <summary>I only have an idea. Is that enough?</summary>
+            <p>Yes. Most of our projects start that way. We help shape it into a plan before anything gets built.</p>
+          </details>
+          <details>
+            <summary>Can you fix my existing Shopify store or website?</summary>
+            <p>Definitely. We take on fixes and improvements for existing sites and stores, not just new builds.</p>
+          </details>
+          <details>
+            <summary>Do you work with clients outside India?</summary>
+            <p>Yes. We work remotely with clients anywhere, over calls, WhatsApp and email.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--tint" id="contact">
+      <div class="container">
+        <div class="contact reveal">
+          <div class="contact__info">
+            <p class="label label--light">Contact</p>
+            <h2>Tell us what you need.</h2>
+            <p>Send us a short note about your requirement, or call or WhatsApp us. We reply within one business day.</p>
+            <ul class="contact__list">
+              <li><a href="tel:+919845627052"><svg class="ico"><use href="#i-call"/></svg><span><small>Call</small>+91 98456 27052</span></a></li>
+              <li><a href="https://wa.me/919845627052" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg><span><small>WhatsApp</small>Message us</span></a></li>
+              <li><a href="mailto:thecoreconduitofficial@gmail.com" class="js-email"><svg class="ico"><use href="#i-mail"/></svg><span><small>Email</small><b class="js-email-text">thecoreconduitofficial@gmail.com</b></span></a></li>
+            </ul>
+          </div>
+          <form class="form" id="contact-form" novalidate>
+            <div class="form__row">
+              <label>Your name<input type="text" name="name" required autocomplete="name" placeholder="Your name" /></label>
+              <label>Email<input type="email" name="email" required autocomplete="email" placeholder="you@email.com" /></label>
+            </div>
+            <label>Phone (optional)<input type="tel" name="phone" autocomplete="tel" placeholder="+91" /></label>
+            <fieldset class="chips">
+              <legend>What do you need?</legend>
+              <label><input type="radio" name="service" value="AI agent" checked /><span>AI agent</span></label>
+              <label><input type="radio" name="service" value="Mobile app" /><span>Mobile app</span></label>
+              <label><input type="radio" name="service" value="Website" /><span>Website</span></label>
+              <label><input type="radio" name="service" value="Shopify" /><span>Shopify</span></label>
+              <label><input type="radio" name="service" value="UI/UX design" /><span>UI/UX design</span></label>
+              <label><input type="radio" name="service" value="Audit" /><span>Site audit</span></label>
+              <label><input type="radio" name="service" value="Meta & Google Ads" /><span>Ads</span></label>
+              <label><input type="radio" name="service" value="Not sure yet" /><span>Not sure yet</span></label>
+            </fieldset>
+            <label>Tell us about it<textarea name="message" rows="4" required placeholder="Briefly describe your requirement"></textarea></label>
+            <button type="submit" class="btn btn--dark">Send message <span aria-hidden="true">→</span></button>
+            <p class="form__status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <p class="footer__big">From daily fixes<br /><span>to full growth.</span></p>
+        <div class="footer__cols">
+          <div>
+            <p class="footer__head">Explore</p>
+            <a href="#services">Services</a><a href="#work">Work</a><a href="#ai">AI agents</a><a href="#faq">FAQ</a>
+          </div>
+          <div>
+            <p class="footer__head">Get in touch</p>
+            <a href="tel:+919845627052">+91 98456 27052</a>
+            <a href="https://wa.me/919845627052" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="mailto:thecoreconduitofficial@gmail.com">thecoreconduitofficial@gmail.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__row">
+        <p>© <span id="year"></span> The Core Conduit. Made in Bangalore, India.</p>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- phone-only sticky actions -->
+  <div class="mobile-cta" aria-hidden="true">
+    <a href="https://wa.me/919845627052" target="_blank" rel="noopener" tabindex="-1" class="mobile-cta__wa"><svg class="ico"><use href="#i-wa"/></svg>WhatsApp</a>
+    <a href="#contact" tabindex="-1" class="mobile-cta__main">Book a free call</a>
+  </div>
+
+  <script src="script.js?v=32"></script>
+</body>
+</html>
