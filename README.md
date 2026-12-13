@@ -47,4 +47,4 @@ Then open http://localhost:5173.
 ## Making changes
 
 When you edit `styles.css` or `script.js`, raise the `?v=` number on their links in
-`index.html` (for example `?v=32` to `?v=33`) so visitors' browsers load the new version.
+`index.html` (for example `?v=33` to `?v=34`) so visitors' browsers load the new version.

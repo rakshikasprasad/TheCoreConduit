@@ -94,3 +94,12 @@ form.addEventListener("submit", (e) => {
   status.className = "form__status ok";
   form.reset();
 });
+
+// Tap a moving row (problems or screenshots) to pause it, tap again to resume
+document.querySelectorAll(".pains__viewport, .showcase").forEach((row) => {
+  const track = row.querySelector(".pains__track, .showcase__track");
+  row.addEventListener("click", (e) => {
+    if (e.target.closest("a")) return;
+    track.classList.toggle("paused");
+  });
+});

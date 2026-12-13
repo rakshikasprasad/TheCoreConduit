@@ -367,12 +367,11 @@ a.case__shot:hover img { transform: translateY(-6px); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  *, *::before, *::after { animation: none !important; transition: none !important; }
+  *:not(.pains__track):not(.showcase__track), *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal { opacity: 1; transform: none; }
-  .pains__track { flex-wrap: wrap; width: auto; }
-  .pains__track li[aria-hidden] { display: none; }
-  .pains__track li { white-space: normal; }
 }
+/* tap to pause the moving rows on touch screens */
+.pains__track.paused, .showcase__track.paused { animation-play-state: paused; }
 
 /* =========================================================
    Tablet
